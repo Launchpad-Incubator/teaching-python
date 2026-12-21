@@ -69,7 +69,8 @@ In no particular order:
 - Objects
 - Recursion
 - Separating Files
-- The Run Button (bear with me...)
+- How the sausage gets made
 - More Data Types
+- `git` basics
 - Being Classy (and overly so)
 - If name main
