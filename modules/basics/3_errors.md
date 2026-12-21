@@ -39,6 +39,9 @@ finally:
     print("But this still runs")
 ```
 
+> [!WARNING]
+> Don't use `try`/`catch` excessively. It's usually a sign of bad code when overused.
+
 ## Conclusion
 
 Reading errors is a great back-pocket tool to have on hand. The purple isn't that

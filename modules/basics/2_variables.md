@@ -25,8 +25,11 @@ my_boolean: bool = false
 ```
 
 Type hints also go to more advanced types, like _lists_, _tuples_, and
-_dictionaries_. Lists are **zero-indexed** lists of values that all
-share a type, like this:
+_dictionaries_. Lists are lists of values that all share a type, like this:
+
+> [!IMPORTANT]
+> Lists are what's called _zero-indexed_. That means that index 0 of the list
+> is the first item of the list.
 
 ```python
 my_list: list[int] = [13, 15, 16]
@@ -34,8 +37,6 @@ my_list: list[int] = [13, 15, 16]
 print(my_list)
 print(my_list[2])
 ```
-
-Which outputs:
 
 ```text
 [13, 15, 16]
@@ -46,26 +47,16 @@ Tuples are just groupings of any type, like so:
 
 ```python
 my_tuple: tuple[str, str, int] = ("Aidan", "McMillan", 14)
-
-print(my_tuple)
-print(my_tuple[1])
-```
-
-Output:
-
-```text
-('Aidan', 'McMillan', 14)
-McMillan
 ```
 
 Dictionaries map one value to another. For example:
 
 ```python
-my_dict: dict[str, int]: {
+my_dict: dict[str, int]: [
   "one": 1,
   "two": 2,
   "three": 3,
-}
+]
 ```
 
 ## For the calculator

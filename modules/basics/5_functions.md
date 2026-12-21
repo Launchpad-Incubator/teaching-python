@@ -35,15 +35,14 @@ This example shows a function that doesn't return anything, and just runs its ow
 code. It also introduces _f-strings_. F-strings, also known as formatted strings,
 are strings that interpolate, or insert, variables into the value.
 
-## Function type hints
-
-We can type hint functions, too. The arguments use the `:` operator, just like
-variables. The return type can be denoted with `->`. For example:
-
-```python
-def multiply(a: float, b: float) -> float:
-    return a * b
-```
+> [!NOTE]
+> We can type hint functions, too. The arguments use the `:` operator, just like
+> variables. The return type can be denoted with `->`. For example:
+>
+> ```python
+> def multiply(a: float, b: float) -> float:
+>     return a * b
+> ```
 
 ## In the calculator
 

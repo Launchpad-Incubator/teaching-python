@@ -12,7 +12,7 @@ to our inputs.
 There are many different comparisons you can do in Python. The main ones are `>`,
 `<`, `<=`, `>=`, `==`, and `!=`. You can compare numbers and variables.
 
-> [!WARNING]
+> [!IMPORTANT]
 > Make sure you use `==` instead of `=`. The single equals sign is called the
 > "assignment operator", and it will error if you try to use it in an `if`
 > statement.
@@ -100,9 +100,10 @@ Which prints:
 4
 ```
 
-Notice that it doesn't print 5. It's a list of _length_ 5, starting from 0,
-**not 1**. That means `range` will actually generate `[0, 1, 2, 3, 4]`, as
-shown. You can also use other lists.
+> ![IMPORTANT]
+> Notice that it doesn't print 5. It's a list of _length_ 5, starting from 0,
+> **not 1**. That means `range` will actually generate `[0, 1, 2, 3, 4]`, as
+> shown. You can also use other lists.
 
 ```python
 numbers = [0, 3, 4, 2]

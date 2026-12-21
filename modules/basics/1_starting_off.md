@@ -19,9 +19,8 @@ like "Yarn ball".
 
 I said we'd build a calculator. So let's start that. Make a folder, call it
 `calculator/`, and inside, make a file called `main.py`. That'll be the code for
-the calculator.
-In `main.py`, we're going
-to put the dashboard of our calculator. We probably want it to look like this:
+the calculator. In `main.py`, we're going to put the dashboard of our calculator.
+We probably want it to look like this:
 
 ```text
 ### CALCULATOR ###
