@@ -5,10 +5,10 @@ A teaching repository for Python fundamentals
 ## How to use this
 
 Below is the "roadmap" of this repo, in quotes because there really isn't a true
-map. We'll start with how and why, then go into why and how we're learning. Next,
-we'll learn basic fundamentals while writing a simple calculator, and that's the
-end of the required part. Go wherever your interests take you from there. There
-are more materials, but none are required beyond that little bit.
+map. We'll start with how and why, then we'll learn basic fundamentals while
+writing a simple calculator, and that's the end of the required part. Go wherever
+your interests take you from there. There are more materials, but none are
+required beyond that little bit.
 
 ## Why?
 
