@@ -24,11 +24,17 @@ my_float: float = 3.1415
 my_boolean: bool = false
 ```
 
-Type hints also go to more advanced types, like _lists_ and _dictionaries_. Lists
+Type hints also go to more advanced types, like _lists_, _tuples_, and _dictionaries_. Lists
 are lists of values that all share a type, like this:
 
 ```python
 my_list: list[int] = [13, 15, 16]
+```
+
+Tuples are just groupings of any type, like so:
+
+```python
+my_tuple: tuple[str, str, int] = ("Aidan", "McMillan", 14)
 ```
 
 Dictionaries map one value to another. For example:
