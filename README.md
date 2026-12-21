@@ -40,7 +40,7 @@ Next, you need an IDE.
 
 > What's that?
 
-IDE stands for _Integrated Development Environment*. It's a text editor, but
+IDE stands for _Integrated Development Environment_. It's a text editor, but
 souped up with features that make it easier for developers to write code.
 Think syntax highlighting, inline error displays, debuggers, and the run
 button. These are all parts of an IDE. Where you download depends on which
