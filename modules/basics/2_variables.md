@@ -48,7 +48,7 @@ stores our user input. We can set it equal to `input()`, which gets an input
 from the user. That looks like this (written after our other dashboard code):
 
 ```python
-command = input()
+command = input("Select operation: ")
 ```
 
 ## Conclusion
