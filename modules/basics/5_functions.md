@@ -47,7 +47,17 @@ def multiply(a: float, b: float) -> float:
 
 ## In the calculator
 
-We can now extract the dashboard drawing to a function, like so:
+The first function we'll write will get the two numbers for the operation. It'll
+look something like this:
+
+```python
+def get_numbers() -> tuple[float, float]:
+    first: float = input("Enter first number: ")
+    second: float = input("Enter second number: ")
+    return (first, second)
+```
+
+We can also extract the dashboard drawing to a function, like so:
 
 ```python
 def dashboard() -> None:

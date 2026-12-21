@@ -56,11 +56,12 @@ is good for microcontrollers and MicroPython, which we'll talk about later.
 
 1. [Starting Off](modules/basics/1_starting_off.md)
 2. [Variables](modules/basics/2_variables.md)
-3. [Functions](modules/basics/3_functions.md)
-4. Control Flow
-5. Modules
-6. Comments (and why not)
-7. Code Style (and why it's essential)
+3. [Errors](modules/basics/3_errors.md)
+4. [Functions](modules/basics/4_functions.md)
+5. [Control Flow](modules/basics/5_control_flow.md)
+6. Modules
+7. Comments (and why not)
+8. Code Style (and why it's essential)
 
 ## Further Learning
 
