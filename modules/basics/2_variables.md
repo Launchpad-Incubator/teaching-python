@@ -4,12 +4,12 @@
 
 A variable is simply a value that can be set and used. In Python, variables are
 set using the `=` operator. They can be given values of many types, like strings,
-numbers, and booleans (true or false values).
+numbers, and booleans (`True` or `False` values).
 
 ```python
 my_string = "This is a string!"
 my_number = 14
-my_boolean = true
+my_boolean = True
 ```
 
 ## Type hints
