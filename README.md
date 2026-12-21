@@ -59,7 +59,7 @@ is good for microcontrollers and MicroPython, which we'll talk about later.
 3. [Errors](modules/basics/3_errors.md)
 4. [Functions](modules/basics/4_functions.md)
 5. [Control Flow](modules/basics/5_control_flow.md)
-6. Modules
+6. [Modules](modules/basics/6_modules.md)
 7. Comments (and why not)
 8. Code Style (and why it's essential)
 
