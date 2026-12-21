@@ -40,11 +40,11 @@ my_tuple: tuple[str, str, int] = ("Aidan", "McMillan", 14)
 Dictionaries map one value to another. For example:
 
 ```python
-my_dict: dict[str, int]: [
+my_dict: dict[str, int]: {
   "one": 1,
   "two": 2,
   "three": 3,
-]
+}
 ```
 
 ## For the calculator
