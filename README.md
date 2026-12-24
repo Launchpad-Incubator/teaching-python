@@ -62,7 +62,7 @@ is good for microcontrollers and MicroPython, which we'll talk about later.
 6. [Modules](modules/basics/6_modules.md)
 7. [Code Style](modules/basics/7_code_style.md)
 
-## Further Learning
+## Extended Learning
 
 In no particular order:
 
@@ -73,4 +73,4 @@ In no particular order:
 - More Data Types
 - `git` basics
 - Being Classy (and overly so)
-- If name main
+- [If name main](modules/extended/if_name_main.md)
